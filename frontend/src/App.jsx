@@ -21,11 +21,11 @@ function App() {
     }, []); // Empty dependency array means run once on every start
 
     return (
-      <>
+      <div>
         <Test posts={ posts } name="Peter"/>
         <Footer />
-      </>
+      </div>
     );
 }
 
-export default App
+export default App;
