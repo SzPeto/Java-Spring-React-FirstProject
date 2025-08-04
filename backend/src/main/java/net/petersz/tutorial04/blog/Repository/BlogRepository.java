@@ -1,4 +1,4 @@
-package net.petersz.tutorial04.blog.Repository;
+package net.petersz.tutorial04.blog.repository;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;

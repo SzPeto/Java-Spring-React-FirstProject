@@ -1,6 +1,7 @@
-import Test from "./components/Test.jsx"; // Use here as Test(as a local variable), 
-                                          // and the file realtive path is ./component/Test.jsx
+// Use here as Test(as a local variable) and the file realtive path is ./component/Test.jsx
+import Test from "./components/Post/Test.jsx"; 
 import { useEffect, useState } from "react";
+import Footer from "./components/Footer/Footer.jsx"
 
 function App() {
 
@@ -20,9 +21,10 @@ function App() {
     }, []); // Empty dependency array means run once on every start
 
     return (
-      <div>
+      <>
         <Test posts={ posts } name="Peter"/>
-      </div>
+        <Footer />
+      </>
     );
 }
 

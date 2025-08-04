@@ -8,8 +8,8 @@ import java.util.NoSuchElementException;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import net.petersz.tutorial04.blog.Repository.BlogRepository;
 import net.petersz.tutorial04.blog.model.Post;
+import net.petersz.tutorial04.blog.repository.BlogRepository;
 
 @Service
 public class BlogService {
