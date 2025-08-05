@@ -3,7 +3,7 @@ import "./Footer.css"
 function Footer(){
 
     return (
-        <div class="footer-container">
+        <div className="footer-container">
             <p>©{ new Date().getFullYear() } by Peter Szepesi </p>
         </div>
     );

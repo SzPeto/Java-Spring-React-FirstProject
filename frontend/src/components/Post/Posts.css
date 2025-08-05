@@ -1,0 +1,33 @@
+
+.blog-container {
+    border: 1px solid rgb(211, 211, 211);
+    display: flex;
+    flex-direction: row;
+    min-width: 50px;
+    max-width: 40%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 14px;
+    background-color: white;
+    color: rgb(111, 111, 111);
+    box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.3);
+    font-family: Bahnschrift;
+}
+
+.left-blog-content {
+    margin-right: auto;
+}
+
+.right-blog-content {
+    margin-left: auto;
+}
+
+.profile-picture-blog {
+    border-radius: 10px;
+}
+
+.titles-label {
+    font-family: Bahnschrift;
+    font-weight: bold;
+    font-size: 20px;
+}
