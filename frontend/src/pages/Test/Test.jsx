@@ -1,6 +1,10 @@
 import { useEffect, useState } from "react";
-import Posts from "../components/Post/Posts.jsx";
-import Button from "../components/Button/Button.jsx";
+import Posts from "../../components/Post/Posts.jsx";
+import Button from "../../components/Button/Button.jsx";
+
+function pad(n) {
+        return n.toString().padStart(2, '0');
+    }
 
 function Test({ name="guest" }){ // Default value = guest
 
@@ -17,6 +21,26 @@ function Test({ name="guest" }){ // Default value = guest
                       `${pad(now.getHours())}:${pad(now.getMinutes())}:${pad(now.getSeconds())}`;
     const [response, setResponse] = useState("");
     const [posts, setPosts] = useState("");
+    const posts2 = [
+        {
+            id: 20,
+            title: "Twenty",
+            content: "Twentieth content",
+            dateSubmitted: localTime
+        },
+        {
+            id: 21,
+            title: "Twentyone",
+            content: "Twentyfirst content",
+            dateSubmitted: localTime
+        },
+        {
+            id: 22,
+            title: "Twentytwo",
+            content: "Twentysecond content",
+            dateSubmitted: localTime
+        }
+    ]
     
 
     /*
@@ -27,10 +51,6 @@ function Test({ name="guest" }){ // Default value = guest
 
     function changeState(){
         setContentState("You have changed the content");
-    }
-
-    function pad(n) {
-        return n.toString().padStart(2, '0');
     }
 
     // Getting the posts
@@ -60,6 +80,7 @@ function Test({ name="guest" }){ // Default value = guest
             <hr/>
             <h2>Posts</h2>
             <Posts posts={ posts }/>
+            <Posts posts={ posts2 }/>
         </div>
     );
 }

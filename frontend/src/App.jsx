@@ -1,5 +1,5 @@
 // Use here as Test(as a local variable) and the file realtive path is ./component/Test.jsx
-import Test from "./pages/Test.jsx"; 
+import Test from "./pages/Test/Test.jsx"; 
 import Footer from "./components/Footer/Footer.jsx"
 
 function App() {
